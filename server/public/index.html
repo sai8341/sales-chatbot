@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechAcademy Sales Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<body>
+    <div class="chat-container">
+        <header>
+            <h1>TechAcademy Assistant</h1>
+            <p>Ask about our courses!</p>
+        </header>
+
+        <!-- Lead Status Indicator -->
+        <div class="lead-status pending" id="leadStatus">
+            👤 Getting to know you...
+        </div>
+
+        <div id="messages-area" class="messages-area">
+            <!-- Messages will appear here -->
+        </div>
+        <div id="typing-indicator" class="typing-indicator hidden">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off">
+            <button id="send-btn" onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

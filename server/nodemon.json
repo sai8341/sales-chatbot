@@ -1,0 +1,7 @@
+{
+    "ignore": [
+        "leads.json",
+        "sales.json",
+        "database.json"
+    ]
+}
